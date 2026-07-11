@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Aurelia Kumadey.
+# I'm Aurelia Kumadey.
 
 ### Aspiring Software Engineer | Programmer | Problem Solver
 
@@ -15,7 +15,7 @@ Welcome to my GitHub profile! I'm passionate about building impactful software, 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 - HTML5
@@ -27,14 +27,8 @@ Welcome to my GitHub profile! I'm passionate about building impactful software, 
 
 ## Let's Connect
 
-- 💼 LinkedIn: [www.linkedin.com/in/aurelia-kumadey]
-- 📧 Email: [aureliakumadey@gmail.com]
-
----
-
-##  Personal Motto
-
-> "Code. Learn. Build. Repeat."
+- LinkedIn: [www.linkedin.com/in/aurelia-kumadey]
+- Email: [aureliakumadey@gmail.com]
 
 ---
 
